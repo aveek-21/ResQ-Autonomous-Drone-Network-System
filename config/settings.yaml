@@ -1,0 +1,27 @@
+﻿project_name: "ResQ Autonomous Drone Network"
+version: "0.1.0"
+
+environment: "development"
+debug: true
+
+api:
+  host: "127.0.0.1"
+  port: 8000
+
+logging:
+  level: "INFO"
+
+paths:
+  data_dir: "datasets"
+  models_dir: "models"
+  logs_dir: "logs"
+
+simulation:
+  enabled: true
+  update_rate_hz: 10
+  max_drones: 5
+
+safety:
+  require_operator_authorization: true
+  enable_emergency_stop: true
+  enforce_geofence: true
