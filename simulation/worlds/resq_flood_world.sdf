@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<sdf version="1.10">
+  <world name="resq_flood_world">
+    <physics name="default" type="ode">
+      <max_step_size>0.004</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+    <include>
+      <uri>model://sun</uri>
+    </include>
+    <model name="restricted_zone">
+      <static>true</static>
+      <pose>20 20 0.5 0 0 0</pose>
+      <link name="link">
+        <collision name="collision">
+          <geometry><box><size>20 20 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>20 20 1</size></box></geometry>
+          <material><ambient>0.8 0.1 0.1 0.35</ambient></material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>

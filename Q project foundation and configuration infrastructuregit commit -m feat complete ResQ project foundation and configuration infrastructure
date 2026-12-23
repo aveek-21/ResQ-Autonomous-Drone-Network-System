@@ -1,0 +1,16 @@
+ .env.example                    |  8 [32m++++[m
+ config/logging.yaml             | 27 [32m+++++++++++[m
+ config/settings.yaml            | 27 [32m+++++++++++[m
+ pyproject.toml                  | 14 [32m++++++[m
+ src/resq/__init__.py            |  3 [32m++[m
+ src/resq/config/settings.py     | 99 [32m+++++++++++++++++++++++++++++++++++++++++[m
+ src/resq/core/application.py    | 10 [32m+++++[m
+ src/resq/core/exceptions.py     | 22 [32m+++++++++[m
+ src/resq/core/logging.py        | 47 [32m+++++++++++++++++++[m
+ src/resq/mission/__init__.py    |  1 [32m+[m
+ src/resq/monitoring/__init__.py |  1 [32m+[m
+ src/resq/navigation/__init__.py |  1 [32m+[m
+ src/resq/perception/__init__.py |  1 [32m+[m
+ tests/unit/test_config.py       | 45 [32m+++++++++++++++++++[m
+ tests/unit/test_logging.py      | 48 [32m++++++++++++++++++++[m
+ 15 files changed, 354 insertions(+)
